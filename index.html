@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspire - Ngắm Sao & Tư Duy</title>
+    <style>
+        :root {
+            --primary: #4a90e2; /* Xanh dương */
+            --accent: #b39ddb;  /* Tím pastel */
+            --bg: #ffffff;
+            --text: #34495e;
+            --light-gray: #f8f9fa;
+        }
+
+        * { box-sizing: border-box; transition: all 0.3s ease; }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: #fff;
+            position: relative;
+        }
+
+        /* Ngôi sao trang trí */
+        .decoration-star {
+            position: absolute;
+            color: var(--accent);
+            font-size: 1.2rem;
+            opacity: 0.4;
+            animation: blink 2s infinite alternate;
+            pointer-events: none;
+        }
+
+        @keyframes blink {
+            from { opacity: 0.2; transform: scale(0.8); }
+            to { opacity: 0.7; transform: scale(1.1); }
+        }
+
+        /* Hình ảnh */
+        .image-wrapper {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary);
+            font-weight: 400;
+            margin-bottom: 5px;
+        }
+
+        .slogan {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #95a5a6;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        /* Khung câu hỏi */
+        .card {
+            background: var(--light-gray);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid transparent
